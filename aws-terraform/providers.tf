@@ -6,7 +6,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket = "8616-2618-2051-tf-state"
+    bucket = "307553794930-tfstate"
     key    = "state.tf"
     region = "ap-southeast-2"
   }
